@@ -1,0 +1,19 @@
+{
+  "slug": "messages",
+  "name": { "tr": "Mesajlaşma", "en": "Messaging" },
+  "description": {
+    "tr": "Öğrenciler ile öğretmenler ve rehberlik servisi arasında anlık mesajlaşma modülü",
+    "en": "Direct messaging between students, teachers, and counselors"
+  },
+  "icon": "message",
+  "category": "crm",
+  "sort_order": 6,
+  "default_active": true,
+  "routes": [
+    { "method": "GET",  "path": "/mesajlar", "action": "index" },
+    { "method": "GET",  "path": "/mesajlar/{userId}", "action": "index" },
+    { "method": "POST", "path": "/api/mesajlar/gonder", "action": "send" },
+    { "method": "GET",  "path": "/api/mesajlar/sohbet/{userId}", "action": "fetchThread" },
+    { "method": "GET",  "path": "/api/mesajlar/okunmamis", "action": "unreadSummary" }
+  ]
+}

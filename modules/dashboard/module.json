@@ -1,0 +1,15 @@
+{
+  "slug": "dashboard",
+  "name": { "tr": "Genel Bakış Paneli", "en": "Dashboard Overview" },
+  "description": {
+    "tr": "Özet istatistikler, son kayıtlar, kartlar ve yaklaşan ödemeler",
+    "en": "Summary metrics, recent students, cards, and upcoming payments"
+  },
+  "icon": "home",
+  "category": "crm",
+  "sort_order": 1,
+  "default_active": true,
+  "routes": [
+    { "method": "GET", "path": "/panel", "action": "index" }
+  ]
+}

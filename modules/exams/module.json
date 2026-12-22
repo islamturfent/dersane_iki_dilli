@@ -1,0 +1,26 @@
+{
+  "slug": "exams",
+  "name": { "tr": "Online Deneme Sınavı (TYT/AYT)", "en": "Online Mock Exams (TYT/AYT)" },
+  "description": {
+    "tr": "PDF/Görsel soru kitapçığı + Optik Cevap Formu ve basılı deneme D/Y/Net karne sistemi",
+    "en": "PDF/Image exam booklet + Optical Answer Sheet and paper mock exam D/Y/Net scorecards"
+  },
+  "icon": "clipboard",
+  "category": "crm",
+  "sort_order": 5,
+  "default_active": true,
+  "routes": [
+    { "method": "GET",  "path": "/sinavlar", "action": "index" },
+    { "method": "POST", "path": "/sinavlar/kaydet", "action": "storeExam" },
+    { "method": "POST", "path": "/sinavlar/{id}/guncelle", "action": "updateExam" },
+    { "method": "POST", "path": "/sinavlar/{id}/sil", "action": "deleteExam" },
+    { "method": "GET",  "path": "/sinavlar/{slug}/yonet", "action": "manage" },
+    { "method": "POST", "path": "/sinavlar/{id}/cevap-anahtari", "action": "saveAnswerKey" },
+    { "method": "POST", "path": "/sinavlar/basili-sonuc", "action": "storePaperResult" },
+    { "method": "POST", "path": "/sinavlar/{slug}/baslat", "action": "startAttempt" },
+    { "method": "GET",  "path": "/sinavlar/oturum/{id}", "action": "take" },
+    { "method": "POST", "path": "/api/sinav/oturum/{id}/cevap", "action": "saveAnswer" },
+    { "method": "POST", "path": "/sinavlar/oturum/{id}/bitir", "action": "finishAttempt" },
+    { "method": "GET",  "path": "/sinavlar/sonuc/{id}", "action": "result" }
+  ]
+}

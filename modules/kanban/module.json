@@ -1,0 +1,28 @@
+{
+  "slug": "kanban",
+  "name": { "tr": "Kanban Panoları (Trello)", "en": "Kanban Boards (Trello)" },
+  "description": {
+    "tr": "Sürükle-bırak aday takip, görev ve kayıt hunisi panoları",
+    "en": "Drag-and-drop lead pipeline, tasks, and enrollment boards"
+  },
+  "icon": "columns",
+  "category": "crm",
+  "sort_order": 2,
+  "default_active": true,
+  "routes": [
+    { "method": "GET",  "path": "/pano", "action": "index" },
+    { "method": "GET",  "path": "/pano/{slug}", "action": "index" },
+    { "method": "POST", "path": "/api/kanban/boards", "action": "createBoard" },
+    { "method": "POST", "path": "/api/kanban/lists", "action": "createList" },
+    { "method": "POST", "path": "/api/kanban/lists/{id}/delete", "action": "deleteList" },
+    { "method": "POST", "path": "/api/kanban/cards", "action": "createCard" },
+    { "method": "GET",  "path": "/api/kanban/cards/{id}", "action": "getCard" },
+    { "method": "POST", "path": "/api/kanban/cards/{id}/update", "action": "updateCard" },
+    { "method": "POST", "path": "/api/kanban/cards/{id}/move", "action": "moveCard" },
+    { "method": "POST", "path": "/api/kanban/cards/{id}/delete", "action": "deleteCard" },
+    { "method": "POST", "path": "/api/kanban/cards/{id}/checklists", "action": "addChecklist" },
+    { "method": "POST", "path": "/api/kanban/checklists/{id}/toggle", "action": "toggleChecklist" },
+    { "method": "POST", "path": "/api/kanban/checklists/{id}/delete", "action": "deleteChecklist" },
+    { "method": "POST", "path": "/api/kanban/cards/{id}/comments", "action": "addComment" }
+  ]
+}

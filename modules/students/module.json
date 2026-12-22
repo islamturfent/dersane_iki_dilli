@@ -1,0 +1,19 @@
+{
+  "slug": "students",
+  "name": { "tr": "Öğrenci & Veli Yönetimi", "en": "Students & Parents" },
+  "description": {
+    "tr": "Öğrenci profilleri, veli iletişimi, fotoğraf ve kayıt durumları",
+    "en": "Student profiles, parent contacts, photos, and enrollment status"
+  },
+  "icon": "users",
+  "category": "crm",
+  "sort_order": 3,
+  "default_active": true,
+  "routes": [
+    { "method": "GET",  "path": "/ogrenciler", "action": "index" },
+    { "method": "GET",  "path": "/ogrenciler/{slug}", "action": "detail" },
+    { "method": "POST", "path": "/ogrenciler/kaydet", "action": "store" },
+    { "method": "POST", "path": "/ogrenciler/{id}/guncelle", "action": "update" },
+    { "method": "POST", "path": "/ogrenciler/{id}/sil", "action": "delete" }
+  ]
+}

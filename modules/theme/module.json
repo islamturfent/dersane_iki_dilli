@@ -1,0 +1,16 @@
+{
+  "slug": "theme",
+  "name": { "tr": "Tema & Renk Özelleştirme", "en": "Theme & Color Studio" },
+  "description": {
+    "tr": "Kurumsal renk paleti, canlı önizleme ve karanlık mod yönetimi",
+    "en": "Brand color palette customizer, live preview, and dark mode toggle"
+  },
+  "icon": "palette",
+  "category": "system",
+  "sort_order": 10,
+  "default_active": true,
+  "routes": [
+    { "method": "GET",  "path": "/ayarlar/tema", "action": "index" },
+    { "method": "POST", "path": "/ayarlar/tema", "action": "save" }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "slug": "guidance",
+  "name": { "tr": "Rehberlik Servisi & Online Görüşme", "en": "Guidance & Online Counseling" },
+  "description": {
+    "tr": "Randevu sistemi, canlı video/sohbet odalı online rehberlik ve görüşme notları",
+    "en": "Counseling appointment booking, live online video/chat guidance room, and session notes"
+  },
+  "icon": "heart",
+  "category": "crm",
+  "sort_order": 7,
+  "default_active": true,
+  "routes": [
+    { "method": "GET",  "path": "/rehberlik", "action": "index" },
+    { "method": "POST", "path": "/rehberlik/randevu-al", "action": "book" },
+    { "method": "POST", "path": "/rehberlik/randevu/{id}/durum", "action": "updateStatus" },
+    { "method": "POST", "path": "/rehberlik/randevu/{id}/sil", "action": "delete" },
+    { "method": "GET",  "path": "/rehberlik/oturum/{id}", "action": "session" },
+    { "method": "POST", "path": "/api/rehberlik/oturum/{id}/mesaj", "action": "postSessionMessage" },
+    { "method": "GET",  "path": "/api/rehberlik/oturum/{id}/mesajlar", "action": "fetchSessionMessages" }
+  ]
+}

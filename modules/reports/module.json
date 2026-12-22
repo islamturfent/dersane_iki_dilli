@@ -1,0 +1,15 @@
+{
+  "slug": "reports",
+  "name": { "tr": "Raporlama & Analitik", "en": "Reports & Analytics" },
+  "description": {
+    "tr": "Kayıt dönüşüm oranları, finansal özet ve pano istatistikleri",
+    "en": "Conversion funnels, financial summaries, and board analytics"
+  },
+  "icon": "chart",
+  "category": "crm",
+  "sort_order": 8,
+  "default_active": true,
+  "routes": [
+    { "method": "GET", "path": "/raporlar", "action": "index" }
+  ]
+}

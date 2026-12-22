@@ -1,0 +1,13 @@
+{
+  "name": "dersane-crm",
+  "version": "1.0.0",
+  "description": "Framework-free Dersane CRM (PHP, TypeScript, Vanilla JS, Vanilla CSS)",
+  "private": true,
+  "scripts": {
+    "build:ts": "tsc",
+    "watch:ts": "tsc --watch"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2"
+  }
+}

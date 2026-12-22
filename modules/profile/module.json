@@ -1,0 +1,17 @@
+{
+  "slug": "profile",
+  "name": { "tr": "Profil & Fotoğraf Yönetimi", "en": "User Profile & Photo" },
+  "description": {
+    "tr": "Kullanıcıların kendi kişisel bilgilerini, fotoğrafını ve şifresini yönetmesi",
+    "en": "Self-service personal profile editor, photo upload, and password change"
+  },
+  "icon": "user",
+  "category": "account",
+  "sort_order": 9,
+  "default_active": true,
+  "routes": [
+    { "method": "GET",  "path": "/profil", "action": "index" },
+    { "method": "POST", "path": "/profil/guncelle", "action": "update" },
+    { "method": "POST", "path": "/profil/sifre", "action": "updatePassword" }
+  ]
+}
